@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600&family=Orbitron:wght@400;600;700&display=swap');
+
+:root {
+  --neon-blue: #00e5ff;
+  --neon-pink: #ff0055;
+  --asphalt: #0d0d0d;
+  --panel-bg: rgba(10, 16, 24, 0.52);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--asphalt);
+  font-family: 'Orbitron', 'Exo 2', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#root,
+.app-root {
+  width: 100vw;
+  height: 100vh;
+}
+
+.game-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+}
+
+#hud-container {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  color: #fff;
+  text-shadow: 0 0 10px var(--neon-blue);
+}
